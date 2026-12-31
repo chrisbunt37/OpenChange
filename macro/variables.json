@@ -7,5 +7,5 @@
  "#<Probe_fast>": { "name": "Fast probe speed", "unit": "mm/min", "help": "First touch of the setter.", "default": 300, "min": 20, "max": 600 },
  "#<Probe_slow>": { "name": "Slow probe speed", "unit": "mm/min", "help": "Second, accurate touch.", "default": 40, "min": 5, "max": 100 },
  "#<Spindle_stop_time>": { "name": "Spindle stop wait", "unit": "seconds", "help": "Time for the spindle to stop before it goes to the setter.", "default": 4, "min": 1, "max": 30 },
- "#<Unload_Impacts>": { "name": "Tightening taps", "unit": "count", "help": "Taps down onto the pocket after a tool is threaded on. The macro calls this Unload_Impacts.", "default": 3, "min": 1, "max": 6 }
+ "#<Unload_Impacts>": { "name": "Tightening hits when loading", "unit": "count", "help": "Taps down onto the pocket after a tool is threaded on. The macro calls this Unload_Impacts.", "default": 3, "min": 1, "max": 6 }
 }

@@ -10,7 +10,8 @@
   m6_macro: "$LocalFS/Run=/.macros/M6_macro.g"
 
 probe:
-  pin: gpio.34:low   # example only: the probe pin depends on your board
+  pin: gpio.14:pu   # mine; the pin depends on your board
+  check_mode_start: true
 ```
 
 The spindle must be able to run in reverse (M4), and you need a tool setter wired to the probe input.
