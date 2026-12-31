@@ -1,0 +1,21 @@
+# Tool change macro (FluidNC, ER11)
+
+1. Edit the positions at the top of `M6_macro.g` for your machine, or use the editor on the
+   [project page](https://engineering.cbfpv.com/openchange#macro).
+2. Upload it to the controller as `/.macros/M6_macro.g`.
+3. Add these lines to your FluidNC config:
+
+```yaml
+# inside your spindle section
+  m6_macro: "$LocalFS/Run=/.macros/M6_macro.g"
+
+probe:
+  pin: gpio.34:low   # example only: the probe pin depends on your board
+```
+
+The spindle must be able to run in reverse (M4), and you need a tool setter wired to the probe input.
+
+**Check every position for your machine, do the first run slowly with nothing in the way, and keep your hand on
+the emergency stop.**
+
+ER20: the macro hasn't been adapted to ER20 yet. It's coming once test parts arrive.
