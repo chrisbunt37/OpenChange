@@ -1,6 +1,6 @@
 # Tool change macro (FluidNC, ER11)
 
-1. Edit the positions at the top of `M6_macro.g` for your machine, or use the editor on the
+1. Edit the positions at the top of `M6_macro.g` (the current variables are set for my machine), or use the editor on the
    [project page](https://engineering.cbfpv.com/openchange#macro).
 2. Upload it to the controller as `/.macros/M6_macro.g`.
 3. Add these lines to your FluidNC config:
