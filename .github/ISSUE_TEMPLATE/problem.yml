@@ -1,0 +1,10 @@
+name: Report a problem
+description: Something doesn't fit, print or work.
+labels: [bug]
+body:
+  - type: dropdown
+    attributes: { label: Version, options: [ER11 4-tool, ER11 6-tool, ER20 4-tool, ER20 6-tool] }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What happened?, description: "Remove Wi-Fi names and passwords from anything you paste." }
+    validations: { required: true }
