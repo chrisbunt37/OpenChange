@@ -1,6 +1,6 @@
 # OpenChange
 
-![The finished rack on a CNC](docs/images/rack.jpg)
+![The finished rack on a CNC](docs/images/cover.jpg)
 
 An open-source automatic tool changer that uses your spindle's own rotation to swap ER collet nuts.
 No drawbar or air. Designed for a FluidNC controller with a spindle that can reverse. Other controllers can be adapted, software changes only.
