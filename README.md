@@ -3,7 +3,7 @@
 ![The finished rack on a CNC](docs/images/rack.jpg)
 
 An open-source automatic tool changer that uses your spindle's own rotation to swap ER collet nuts.
-No drawbar or air. Designed for a FluidNC controller.
+No drawbar or air. Designed for a FluidNC controller with a spindle that can reverse. Other controllers can be adapted, software changes only.
 
 **[Build guide →](https://engineering.cbfpv.com/openchange#build)**
 
