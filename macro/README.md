@@ -10,7 +10,7 @@
   m6_macro: "$LocalFS/Run=/.macros/M6_macro.g"
 
 probe:
-  pin: gpio.14:pu   # mine; the pin depends on your board
+  pin: gpio.14:pu   # pin 14 is for my probe; the pin you set depends on your board and probe
   check_mode_start: true
 ```
 
